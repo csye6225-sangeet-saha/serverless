@@ -32,7 +32,8 @@ functions.cloudEvent('helloPubSub', cloudEvent => {
     to: email,
     from: 'testmail@paracloud.site',
     subject: 'Email Verification',
-    html: `<a href="http://paracloud.site:8080/v1/user/verify/${verificationToken}">http://localhost:8080/v1/user/verify/${verificationToken}</a>`,
+    html: `<p>Click <a href="https://paracloud.site/v1/user/verify/${verificationToken}">here</a> to verify your email address.</p>`,
+    text: `Click the following link to verify your email address: https://paracloud.site/v1/user/verify/${verificationToken}`
   };
 
   // Send email using SendGrid
